@@ -89,6 +89,8 @@
       # Enable Homebrew
       homebrew = {
         enable = true;
+        autoUpdate = true;
+        cleanup = "zap";
 
         taps = [
           "hashicorp/tap"
@@ -109,6 +111,7 @@
           "terraform"
           "terraform-docs"
           "terragrunt"
+          "crossplane"
           "tpm"
           "wget"
           "confluentinc/tap/cli"
@@ -121,10 +124,19 @@
           "telnet"
           "tree"
           "jj"
+          "ghc"
+          "cabal-install"
+          "haskell-language-server"
+          "stack"
+          "conftest"
+          "rust"
+          "pre-commit"
+          "gh"
+          "bats-core"
         ];
         casks = [
           "1password-cli"
-          "google-cloud-sdk"
+          "gcloud-cli"
         ];
       };
   };
@@ -145,3 +157,4 @@
     };
   };
 }
+
