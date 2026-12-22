@@ -81,6 +81,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 export GOPATH=$(go env GOPATH)
 export PATH=$PATH:$(go env GOPATH)/bin
+export PATH="$HOME/.local/bin:$PATH"
 
 
 # The next line updates PATH for the Google Cloud SDK.

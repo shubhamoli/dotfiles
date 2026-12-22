@@ -12,7 +12,9 @@
   programs.htop.enable = true;
   programs.htop.settings.show_program_path = true;
 
-  home.packages = with pkgs; [];
+  home.packages = [
+    (pkgs.callPackage ./k-shell.nix { })
+  ];
 
   services.gpg-agent = {
     enable = true;
